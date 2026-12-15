@@ -7,7 +7,7 @@ This folder contains the three coding deliverables and the theory assignment for
 - [`week33_engineering/`](week33_engineering/README.md) — isolated API design lab: two live contract versions, OpenAPI exports and consistency checks, API-key authentication, scopes, tenant isolation, a counterexample and timing evidence.
 - [`week33_product/product A/`](week33_product/product%20A/README.md) — persistent learning-notes API with tenant-scoped local semantic retrieval, API versions, and synthetic identity/scopes.
 - [`week33_product/product B/`](week33_product/product%20B/README.md) — local reproduction of Open Library issue #12683, comparing the FastAPI cookie-security helper with manual OpenAPI patching.
-- `Week33_Theory_Assignment.docx` — answered after the code projects; review the responses and revise them in your own words before submission, as the assignment requests original work.
+
 
 ## Test commands
 
